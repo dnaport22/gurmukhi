@@ -1,0 +1,33 @@
+# Reference config of Gurmukhi-relevant sources.
+# scripts/fetch.py currently takes these as CLI flags; this file is a
+# checklist / future input for a `--config` batch-run mode once you add
+# more sources.
+
+sources:
+  - name: sangraha
+    subset: verified
+    lang: pan
+    notes: >
+      Human-verified web scrape + OCR'd PDFs + transcripts. Highest quality,
+      start here.
+
+  - name: sangraha
+    subset: unverified
+    lang: pan
+    notes: >
+      Perplexity-filtered web text. Larger, noisier. Good bulk volume once
+      'verified' is exhausted.
+
+  - name: sangraha
+    subset: synthetic
+    lang: pan
+    notes: >
+      MT'd Wikimedia content. Check the current HF split list first - not
+      guaranteed to include 'pan'.
+
+# Planned future sources (not yet implemented - add a fetchers/<name>.py
+# and one line in fetchers/registry.py for each):
+#  - ai4bharat/IndicCorpV2 (pa split)
+#  - HuggingFaceFW/fineweb-2 (pan_Guru split)
+#  - Punjabi Wikipedia dump (pa.wikipedia.org)
+#  - OSCAR (pa split, if script-tagged Guru available)

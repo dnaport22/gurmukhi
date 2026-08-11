@@ -1,0 +1,26 @@
+
+
+
+[train_bpe] 20 shard file(s) found
+[train_bpe] inputs: ['data/processed/sangraha/verified/pan', 'data/processed/sangraha/unverified/pan']
+[train_bpe] vocab_size=32000 sample_rate=1.0 max_chars=None
+[train_bpe] streamed 200,000 docs, 484,097,494 chars (11,544,772 chars/s)
+[train_bpe] streamed 400,000 docs, 965,353,729 chars (11,445,678 chars/s)
+[train_bpe] streamed 600,000 docs, 1,448,836,795 chars (11,428,932 chars/s)
+[train_bpe] streamed 800,000 docs, 1,930,141,560 chars (11,275,956 chars/s)
+[train_bpe] stream exhausted: 987,806 docs, 2,383,107,161 chars total
+[train_bpe] training took 217.6s
+[train_bpe] saved tokenizer to tokenizer/gurmukhi_bpe.json
+[train_bpe] final vocab size: 32000
+
+[train_bpe] sanity check:
+  text : ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਗੁਰਮੁਖੀ ਲਿਪੀ ਵਿੱਚ ਲਿਖੀ ਜਾਂਦੀ ਹੈ।
+  toks : ['à¨ª', 'à©°', 'à¨ľ', 'à¨¾', 'à¨¬', 'à©Ģ', 'Ġà¨Ń', 'à¨¾', 'à¨¸', 'à¨¼à¨¾', 'Ġà¨Ĺ', 'à©ģ', 'à¨°à¨®', 'à©ģ', 'à¨ĸ', 'à©Ģ', 'Ġà¨²', 'à¨¿', 'à¨ª', 'à©Ģ', 'Ġà¨µ', 'à¨¿à©±', 'à¨ļ', 'Ġà¨²', 'à¨¿', 'à¨ĸ', 'à©Ģ', 'Ġà¨ľ', 'à¨¾à¨Ĥ', 'à¨¦', 'à©Ģ', 'Ġà¨¹', 'à©Īà¥¤']
+  n    : 33 tokens for 45 chars (0.73 tok/char)
+  round-trip ok: True
+
+  text : ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?
+  toks : ['à¨¸à¨¤', 'à¨¿', 'Ġà¨¸', 'à©į', 'à¨°', 'à©Ģ', 'Ġà¨ħà¨ķ', 'à¨¾', 'à¨²', ',', 'Ġà¨¤', 'à©ģ', 'à¨¸', 'à©Ģà¨Ĥ', 'Ġà¨ķ', 'à¨¿', 'à¨µ', 'à©ĩà¨Ĥ', 'Ġà¨¹', 'à©ĭ?']
+  n    : 20 tokens for 30 chars (0.67 tok/char)
+  round-trip ok: True
+
